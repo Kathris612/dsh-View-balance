@@ -1,0 +1,57 @@
+{
+  "name": "dsh-view-balance",
+  "version": "1.0.0",
+  "description": "Shows DeepSeek account balance and estimated lifetime spend in the composer dock.",
+  "license": "MIT",
+  "author": "Kathris612",
+  "type": "module",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Kathris612/dsh-View-balance.git"
+  },
+  "homepage": "https://github.com/Kathris612/dsh-View-balance#readme",
+  "bugs": {
+    "url": "https://github.com/Kathris612/dsh-View-balance/issues"
+  },
+  "keywords": [
+    "deepseek",
+    "deepseek-harness",
+    "dsh",
+    "dsh-plugin",
+    "balance",
+    "usage",
+    "cost"
+  ],
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg",
+    "./cordis.patch.yml": "./cordis.patch.yml",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "index.js",
+    "client.js",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "icon.svg",
+    "README.md",
+    "LICENSE"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "immediately": true,
+      "inject": [
+        "@deepseek-ai/dsh-client-ui-conversation"
+      ]
+    }
+  },
+  "engines": {
+    "node": ">=22.13.0"
+  }
+}

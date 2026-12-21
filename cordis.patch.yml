@@ -1,0 +1,4 @@
+# Bundle patch: mounts this package as one row in the profile layer stack.
+- insert:
+    - id: view-balance
+      name: 'dsh-view-balance'

@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "dsh-View balance",
+    "description": "Shows your DeepSeek account balance and an estimate of lifetime spend in the composer dock below the message input. Hover for date range, session count and pricing details; click to open the usage page. Balance comes from the signed-in DSH account service; spend is estimated locally from DSH's projection cache, with nothing uploaded or written."
+  }
+}
